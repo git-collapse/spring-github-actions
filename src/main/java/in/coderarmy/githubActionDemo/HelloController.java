@@ -20,4 +20,9 @@ public class HelloController {
     public String hi() {
         return "I am saying Hi!";
     }
+
+    @GetMapping("/hi_again")
+    public String hi_again() {
+        return "I am saying Hi again!";
+    }
 }
